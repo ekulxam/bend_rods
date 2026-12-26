@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,half=bottom": {
+      "model": "bend_rods:block/corner_rods_bottom",
+      "y": 90
+    },
+    "facing=east,half=top": {
+      "model": "bend_rods:block/corner_rods_top",
+      "y": 90
+    },
+    "facing=north,half=bottom": {
+      "model": "bend_rods:block/corner_rods_bottom"
+    },
+    "facing=north,half=top": {
+      "model": "bend_rods:block/corner_rods_top"
+    },
+    "facing=south,half=bottom": {
+      "model": "bend_rods:block/corner_rods_bottom",
+      "y": 180
+    },
+    "facing=south,half=top": {
+      "model": "bend_rods:block/corner_rods_top",
+      "y": 180
+    },
+    "facing=west,half=bottom": {
+      "model": "bend_rods:block/corner_rods_bottom",
+      "y": 270
+    },
+    "facing=west,half=top": {
+      "model": "bend_rods:block/corner_rods_top",
+      "y": 270
+    }
+  }
+}

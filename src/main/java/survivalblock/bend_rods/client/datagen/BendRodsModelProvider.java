@@ -11,7 +11,6 @@ import net.minecraft.client.data.models.blockstates.PropertyDispatch;
 import net.minecraft.client.data.models.model.ModelLocationUtils;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.Half;
 import survivalblock.bend_rods.common.init.BendRodsBlocks;
@@ -34,6 +33,7 @@ public class BendRodsModelProvider extends FabricModelProvider {
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_TWIN_RODS.getBlock());
 
         createPseudoStairs(blockModelGenerators, BendRodsBlocks.VERTICAL_BENT_ROD.getBlock());
+        createPseudoStairs(blockModelGenerators, BendRodsBlocks.CORNER_RODS.getBlock());
     }
 
     @Override

@@ -20,6 +20,7 @@ public class BendRodsTagProviders {
                     .add(BendRodsBlocks.VERTICAL_BENT_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.VERTICAL_T_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.HORIZONTAL_T_ROD.getBlockItemIdOrThrow())
+                    .add(BendRodsBlocks.CORNER_RODS.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.VERTICAL_TWIN_RODS.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.HORIZONTAL_TWIN_RODS.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.END_ROD_STAR.getBlockItemIdOrThrow());

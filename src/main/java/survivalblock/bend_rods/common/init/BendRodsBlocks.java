@@ -5,7 +5,6 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import survivalblock.atmosphere.registrar.annotation.ConstructBlock;
@@ -13,12 +12,7 @@ import survivalblock.atmosphere.registrar.annotation.ConstructItem;
 import survivalblock.atmosphere.registrar.delayed.DelayedBlockRegistrant;
 import survivalblock.atmosphere.registrar.wrapper.BlockPresenter;
 import survivalblock.bend_rods.common.BendRods;
-import survivalblock.bend_rods.common.block.HorizontalTwinRodsBlock;
-import survivalblock.bend_rods.common.block.VerticalBentRodBlock;
-import survivalblock.bend_rods.common.block.BigEndRodBlock;
-import survivalblock.bend_rods.common.block.EndRodStarBlock;
-import survivalblock.bend_rods.common.block.UntetheredEndRodBlock;
-import survivalblock.bend_rods.common.block.VerticalTwinRodsBlock;
+import survivalblock.bend_rods.common.block.*;
 import survivalblock.bend_rods.common.block.t_rod.HorizontalTRodBlock;
 import survivalblock.bend_rods.common.block.t_rod.VerticalTRodBlock;
 
@@ -56,6 +50,11 @@ public final class BendRodsBlocks {
     @ConstructItem
     public static final BlockPresenter<HorizontalTRodBlock> HORIZONTAL_T_ROD = REGISTRANT.registerAndPresent(HorizontalTRodBlock::new, BlockBehaviour.Properties.of());
 
+    // third type of T??
+
+    @ConstructItem
+    public static final BlockPresenter<CornerRodsBlock> CORNER_RODS = REGISTRANT.registerAndPresent(CornerRodsBlock::new, BlockBehaviour.Properties.of());
+
     @ConstructItem
     public static final BlockPresenter<VerticalTwinRodsBlock> VERTICAL_TWIN_RODS = REGISTRANT.registerAndPresent(VerticalTwinRodsBlock::new, BlockBehaviour.Properties.of());
 
@@ -78,6 +77,7 @@ public final class BendRodsBlocks {
                     //,
                     VERTICAL_T_ROD,
                     HORIZONTAL_T_ROD,
+                    CORNER_RODS,
                     VERTICAL_TWIN_RODS,
                     HORIZONTAL_TWIN_RODS,
                     //,
