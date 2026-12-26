@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "bend_rods",
+	"version": "${version}",
+	"name": "Bend Rods",
+	"description": "End Rod Variants",
+	"authors": [
+		"Survivalblock"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/bend_rods",
+		"sources": "https://github.com/ekulxam/bend_rods",
+        "issues": "https://github.com/ekulxam/bend_rods/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/bend_rods/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "survivalblock.bend_rods.common.BendRods"
+		],
+		"fabric-datagen": [
+          "survivalblock.bend_rods.client.datagen.BendRodsDataGenerator"
+		]
+	},
+	"mixins": [
+		"bend_rods.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
