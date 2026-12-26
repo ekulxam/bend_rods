@@ -10,26 +10,29 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
+import java.util.Map;
+
 public class TetrapodRodBlock extends EndRodBlock {
-    public static final VoxelShape SHAPE = Shapes.join(
-            UntetheredEndRodBlock.SHAPES.get(Direction.Axis.X),
+    public static final Map<Direction, VoxelShape> SHAPES = Shapes.rotateAll(
             Shapes.join(
-                    UntetheredEndRodBlock.SHAPES.get(Direction.Axis.Z),
-                    Shapes.box(
-                            0.4375, 0.4375, 0,
-                            0.5625, 0.5625, 0.5625
-                    ),
-                    BooleanOp.OR
-            ),
-            BooleanOp.OR
+                UntetheredEndRodBlock.SHAPES.get(Direction.Axis.X),
+                Shapes.join(
+                        UntetheredEndRodBlock.SHAPES.get(Direction.Axis.Y),
+                        Shapes.box(
+                                0.4375, 0.4375, 0.4375,
+                                0.5625, 0.5625, 1
+                        ),
+                        BooleanOp.OR
+                ),
+                BooleanOp.OR
+        )
     );
 
     public TetrapodRodBlock(Properties properties) {
         super(properties);
     }
 
-    @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return SHAPE;
+    protected VoxelShape getShape(final BlockState state, final BlockGetter level, final BlockPos pos, final CollisionContext context) {
+        return SHAPES.get(state.getValue(FACING));
     }
 }
