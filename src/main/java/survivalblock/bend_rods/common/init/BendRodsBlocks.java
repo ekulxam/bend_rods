@@ -42,7 +42,8 @@ public final class BendRodsBlocks {
     @ConstructItem
     public static final BlockPresenter<VerticalBentRodBlock> VERTICAL_BENT_ROD = REGISTRANT.registerAndPresent(VerticalBentRodBlock::new, BlockBehaviour.Properties.of());
 
-    // horizontal bent rod
+    @ConstructItem
+    public static final BlockPresenter<HorizontalBentRodBlock> HORIZONTAL_BENT_ROD = REGISTRANT.registerAndPresent(HorizontalBentRodBlock::new, BlockBehaviour.Properties.of());
 
     @ConstructItem
     public static final BlockPresenter<VerticalTRodBlock> VERTICAL_T_ROD = REGISTRANT.registerAndPresent(VerticalTRodBlock::new, BlockBehaviour.Properties.of());
@@ -75,7 +76,7 @@ public final class BendRodsBlocks {
                     BIG_END_ROD,
                     UNTETHERED_END_ROD,
                     VERTICAL_BENT_ROD,
-                    //,
+                    HORIZONTAL_BENT_ROD,
                     VERTICAL_T_ROD,
                     HORIZONTAL_T_ROD,
                     //,

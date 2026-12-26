@@ -18,6 +18,7 @@ public class BendRodsTagProviders {
             this.builder(BendRodsBlocks.UNTETHERED_END_RODS)
                     .add(BendRodsBlocks.UNTETHERED_END_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.VERTICAL_BENT_ROD.getBlockItemIdOrThrow())
+                    .add(BendRodsBlocks.HORIZONTAL_BENT_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.VERTICAL_T_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.HORIZONTAL_T_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.CORNER_RODS.getBlockItemIdOrThrow())

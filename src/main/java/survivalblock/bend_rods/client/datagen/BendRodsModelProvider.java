@@ -30,6 +30,7 @@ public class BendRodsModelProvider extends FabricModelProvider {
 
         blockModelGenerators.createNonTemplateModelBlock(BendRodsBlocks.END_ROD_STAR.getBlock());
 
+        blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_BENT_ROD.getBlock());
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.VERTICAL_T_ROD.getBlock());
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_T_ROD.getBlock());
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.VERTICAL_CROSS_RODS.getBlock());
