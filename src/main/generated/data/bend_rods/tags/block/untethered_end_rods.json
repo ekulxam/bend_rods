@@ -1,5 +1,11 @@
 {
   "values": [
-    "bend_rods:untethered_end_rod"
+    "bend_rods:untethered_end_rod",
+    "bend_rods:vertical_bent_rod",
+    "bend_rods:vertical_t_rod",
+    "bend_rods:horizontal_t_rod",
+    "bend_rods:vertical_twin_rods",
+    "bend_rods:horizontal_twin_rods",
+    "bend_rods:end_rod_star"
   ]
 }

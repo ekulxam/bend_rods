@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "bend_rods:block/horizontal_t_rod",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "bend_rods:block/horizontal_t_rod"
+    },
+    "facing=south": {
+      "model": "bend_rods:block/horizontal_t_rod",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bend_rods:block/horizontal_t_rod",
+      "y": 270
+    }
+  }
+}

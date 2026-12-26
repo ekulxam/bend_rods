@@ -1,5 +1,11 @@
 {
   "block.bend_rods.big_end_rod": "Big End Rod",
+  "block.bend_rods.end_rod_star": "End Rod Star",
+  "block.bend_rods.horizontal_t_rod": "Horizontal T Rod",
+  "block.bend_rods.horizontal_twin_rods": "Horizontal Twin Rods",
   "block.bend_rods.untethered_end_rod": "Untethered End Rod",
+  "block.bend_rods.vertical_bent_rod": "Vertical Bent Rod",
+  "block.bend_rods.vertical_t_rod": "Vertical T Rod",
+  "block.bend_rods.vertical_twin_rods": "Vertical Twin Rods",
   "tag.block.bend_rods.untethered_end_rods": "Untethered End Rods"
 }
