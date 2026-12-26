@@ -8,11 +8,10 @@ import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import survivalblock.bend_rods.common.block.HorizontallyRotatedRodBlock;
 
 import java.util.Map;
 
-public class VerticalTRodBlock extends HorizontallyRotatedRodBlock {
+public class VerticalTRodBlock extends TRodBlock {
     public static final Map<Direction, VoxelShape> SHAPES = Shapes.rotateHorizontal(
             Shapes.join(
                     Shapes.box(

@@ -44,6 +44,7 @@ public class VerticalBentRodBlock extends HorizontallyRotatedRodBlock {
                     BooleanOp.OR
             )
     );
+
     public static final EnumProperty<Half> HALF = BlockStateProperties.HALF;
 
     public VerticalBentRodBlock(Properties properties) {
