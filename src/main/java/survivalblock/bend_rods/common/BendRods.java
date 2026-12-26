@@ -6,6 +6,7 @@ import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import survivalblock.bend_rods.common.init.BendRodsBlocks;
 
 public class BendRods implements ModInitializer {
 	public static final String MOD_ID = "bend_rods";
@@ -17,10 +18,7 @@ public class BendRods implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
-
+        BendRodsBlocks.init();
 	}
 
 	public static Identifier id(String path) {
