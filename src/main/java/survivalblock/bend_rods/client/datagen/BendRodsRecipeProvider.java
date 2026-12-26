@@ -45,6 +45,160 @@ public class BendRodsRecipeProvider extends FabricRecipeProvider {
                         .requires(END_ROD, 2)
                         .unlockedBy(getHasName(END_ROD), has(END_ROD))
                         .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.VERTICAL_BENT_ROD, 3)
+                        .pattern(List.of(
+                                "|  ",
+                                "   ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "|| ",
+                                "   ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.HORIZONTAL_BENT_ROD, 3)
+                        .pattern(List.of(
+                                "   ",
+                                "|| ",
+                                " | "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.VERTICAL_T_ROD, 2)
+                        .pattern(List.of(
+                                "   ",
+                                " | ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "   ",
+                                " ||",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "   ",
+                                " | ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.HORIZONTAL_T_ROD, 2)
+                        .pattern(List.of(
+                                " | ",
+                                "|| ",
+                                " | "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.NORMAL_T_ROD, 2)
+                        .pattern(List.of(
+                                " | ",
+                                "   ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "|||",
+                                "   ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.CORNER_RODS, 2)
+                        .pattern(List.of(
+                                "|  ",
+                                "   ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "|| ",
+                                "|  ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.VERTICAL_CROSS_RODS, 2)
+                        .pattern(List.of(
+                                " | ",
+                                "   ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "|||",
+                                "   ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                " | ",
+                                "   ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.HORIZONTAL_CROSS_RODS, 2)
+                        .pattern(List.of(
+                                " | ",
+                                "|||",
+                                " | "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.VERTICAL_GUIDE_RODS, 2)
+                        .pattern(List.of(
+                                " | ",
+                                "   ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "|| ",
+                                " | ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                " | ",
+                                "   ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.HORIZONTAL_GUIDE_RODS, 2)
+                        .pattern(List.of(
+                                " | ",
+                                "   ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                "|||",
+                                " | ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.TETRAPOD_ROD, 2)
+                        .pattern(List.of(
+                                "   ",
+                                " | ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                " | ",
+                                "|||",
+                                " | "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
+                        .save(this.output);
                 ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.END_ROD_STAR, 2)
                         .pattern(List.of(
                                 "   ",

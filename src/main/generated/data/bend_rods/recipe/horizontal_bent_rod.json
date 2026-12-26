@@ -1,0 +1,17 @@
+{
+  "type": "volucraft:amalgamation",
+  "key": {
+    "|": "bend_rods:untethered_end_rod"
+  },
+  "pattern": [
+    [
+      "   ",
+      "|| ",
+      " | "
+    ]
+  ],
+  "result": {
+    "count": 3,
+    "id": "bend_rods:horizontal_bent_rod"
+  }
+}
