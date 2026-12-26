@@ -102,6 +102,6 @@ modrinth {
     dependencies {
         embedded.version "registrar", "${project.registrar_version}"
         embedded.version "volucraft", "${project.volucraft_version}"
-        optional.version "rrv", "${project.rrv_version}"
+        optional.version "rrv", "${project.rrv_version}-fabric"
     }
 }
