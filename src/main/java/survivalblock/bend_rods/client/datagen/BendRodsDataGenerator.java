@@ -8,5 +8,7 @@ public class BendRodsDataGenerator implements DataGeneratorEntrypoint {
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
         FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
         pack.addProvider(BendRodsEnUsLangProvider::new);
+        pack.addProvider(BendRodsModelProvider::new);
+        pack.addProvider(BendRodsRecipeProvider::new);
 	}
 }

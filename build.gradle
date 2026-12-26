@@ -11,6 +11,12 @@ repositories {
             includeGroupAndSubgroups("maven.modrinth")
         }
     }
+    maven {
+        url = "https://maven.cassian.cc"
+        content {
+            includeGroupAndSubgroups("cc.cassian")
+        }
+    }
 }
 
 fabricApi {
@@ -30,6 +36,8 @@ dependencies {
 
     include(implementation("maven.modrinth:volucraft:${project.volucraft_version}"))
     include(implementation("maven.modrinth:registrar:${project.registrar_version}"))
+
+    localRuntime(compileOnlyApi("cc.cassian.rrv:reliable-recipe-viewer-fabric:${project.rrv_version}"))
 }
 
 processResources {

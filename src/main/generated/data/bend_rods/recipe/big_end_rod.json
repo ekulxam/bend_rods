@@ -1,0 +1,16 @@
+{
+  "type": "volucraft:amalgamation",
+  "key": {
+    "|": "minecraft:end_rod"
+  },
+  "pattern": [
+    [
+      "|||",
+      "|||",
+      "|||"
+    ]
+  ],
+  "result": {
+    "id": "bend_rods:big_end_rod"
+  }
+}
