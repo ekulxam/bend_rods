@@ -26,11 +26,14 @@ public class BendRodsModelProvider extends FabricModelProvider {
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
         blockModelGenerators.createRotatableColumn(BendRodsBlocks.BIG_END_ROD.getBlock());
         blockModelGenerators.createRotatableColumn(BendRodsBlocks.UNTETHERED_END_ROD.getBlock());
+        blockModelGenerators.createRotatableColumn(BendRodsBlocks.TETRAPOD_ROD.getBlock());
+
         blockModelGenerators.createNonTemplateModelBlock(BendRodsBlocks.END_ROD_STAR.getBlock());
+
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.VERTICAL_T_ROD.getBlock());
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_T_ROD.getBlock());
-        blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.VERTICAL_TWIN_RODS.getBlock());
-        blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_TWIN_RODS.getBlock());
+        blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.VERTICAL_CROSS_RODS.getBlock());
+        blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_CROSS_RODS.getBlock());
 
         createPseudoStairs(blockModelGenerators, BendRodsBlocks.VERTICAL_BENT_ROD.getBlock());
         createPseudoStairs(blockModelGenerators, BendRodsBlocks.CORNER_RODS.getBlock());

@@ -11,16 +11,16 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 import java.util.Map;
 
-public class VerticalTwinRodsBlock extends HorizontallyRotatedRodBlock {
+public class HorizontalCrossRodsBlock extends HorizontallyRotatedRodBlock {
     public static final Map<Direction, VoxelShape> SHAPES = Shapes.rotateHorizontal(
             Shapes.join(
-                    UntetheredEndRodBlock.SHAPES.get(Direction.Axis.Y),
+                    UntetheredEndRodBlock.SHAPES.get(Direction.Axis.X),
                     UntetheredEndRodBlock.SHAPES.get(Direction.Axis.Z),
                     BooleanOp.OR
             )
     );
 
-    public VerticalTwinRodsBlock(Properties properties) {
+    public HorizontalCrossRodsBlock(Properties properties) {
         super(properties);
     }
 

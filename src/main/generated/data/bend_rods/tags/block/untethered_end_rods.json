@@ -5,8 +5,9 @@
     "bend_rods:vertical_t_rod",
     "bend_rods:horizontal_t_rod",
     "bend_rods:corner_rods",
-    "bend_rods:vertical_twin_rods",
-    "bend_rods:horizontal_twin_rods",
+    "bend_rods:vertical_cross_rods",
+    "bend_rods:horizontal_cross_rods",
+    "bend_rods:tetrapod_rod",
     "bend_rods:end_rod_star"
   ]
 }

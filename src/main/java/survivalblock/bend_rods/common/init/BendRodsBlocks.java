@@ -56,12 +56,13 @@ public final class BendRodsBlocks {
     public static final BlockPresenter<CornerRodsBlock> CORNER_RODS = REGISTRANT.registerAndPresent(CornerRodsBlock::new, BlockBehaviour.Properties.of());
 
     @ConstructItem
-    public static final BlockPresenter<VerticalTwinRodsBlock> VERTICAL_TWIN_RODS = REGISTRANT.registerAndPresent(VerticalTwinRodsBlock::new, BlockBehaviour.Properties.of());
+    public static final BlockPresenter<VerticalCrossRodsBlock> VERTICAL_CROSS_RODS = REGISTRANT.registerAndPresent(VerticalCrossRodsBlock::new, BlockBehaviour.Properties.of());
 
     @ConstructItem
-    public static final BlockPresenter<HorizontalTwinRodsBlock> HORIZONTAL_TWIN_RODS = REGISTRANT.registerAndPresent(HorizontalTwinRodsBlock::new, BlockBehaviour.Properties.of());
+    public static final BlockPresenter<HorizontalCrossRodsBlock> HORIZONTAL_CROSS_RODS = REGISTRANT.registerAndPresent(HorizontalCrossRodsBlock::new, BlockBehaviour.Properties.of());
 
-    // tetrapod
+    @ConstructItem
+    public static final BlockPresenter<TetrapodRodBlock> TETRAPOD_ROD = REGISTRANT.registerAndPresent(TetrapodRodBlock::new, BlockBehaviour.Properties.of());
 
     @ConstructItem
     public static final BlockPresenter<EndRodStarBlock> END_ROD_STAR = REGISTRANT.registerAndPresent(EndRodStarBlock::new, BlockBehaviour.Properties.of());
@@ -77,10 +78,11 @@ public final class BendRodsBlocks {
                     //,
                     VERTICAL_T_ROD,
                     HORIZONTAL_T_ROD,
-                    CORNER_RODS,
-                    VERTICAL_TWIN_RODS,
-                    HORIZONTAL_TWIN_RODS,
                     //,
+                    CORNER_RODS,
+                    VERTICAL_CROSS_RODS,
+                    HORIZONTAL_CROSS_RODS,
+                    TETRAPOD_ROD,
                     END_ROD_STAR
             );
         });

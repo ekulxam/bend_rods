@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "bend_rods:block/vertical_cross_rods",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "bend_rods:block/vertical_cross_rods"
+    },
+    "facing=south": {
+      "model": "bend_rods:block/vertical_cross_rods",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bend_rods:block/vertical_cross_rods",
+      "y": 270
+    }
+  }
+}

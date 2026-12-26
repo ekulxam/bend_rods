@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bend_rods:block/vertical_cross_rods"
+  }
+}
