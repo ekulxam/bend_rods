@@ -10,5 +10,6 @@ public class BendRodsDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(BendRodsEnUsLangProvider::new);
         pack.addProvider(BendRodsModelProvider::new);
         pack.addProvider(BendRodsRecipeProvider::new);
+        pack.addProvider(BendRodsTagProviders.BendRodsBlockTagProvider::new);
 	}
 }

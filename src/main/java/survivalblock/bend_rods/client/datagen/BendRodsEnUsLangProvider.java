@@ -3,6 +3,7 @@ package survivalblock.bend_rods.client.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.tags.TagKey;
 import survivalblock.atmosphere.registrar.wrapper.BlockPresenter;
 import survivalblock.bend_rods.common.init.BendRodsBlocks;
 
@@ -19,8 +20,11 @@ public class BendRodsEnUsLangProvider extends FabricLanguageProvider {
     public void generateTranslations(HolderLookup.Provider provider, TranslationBuilder translationBuilder) {
         for (Field field : BendRodsBlocks.class.getDeclaredFields()) {
             try {
-                if (field.get(null) instanceof BlockPresenter<?> presenter) {
+                Object obj = field.get(null);
+                if (obj instanceof BlockPresenter<?> presenter) {
                     translationBuilder.add(presenter.getBlock(), this.caseCorrect(field.getName()));
+                } else if (obj instanceof TagKey<?> tagKey) {
+                    translationBuilder.add(tagKey, this.caseCorrect(field.getName()));
                 }
             } catch (IllegalAccessException e) {
                 throw new RuntimeException(e);

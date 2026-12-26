@@ -49,7 +49,7 @@ public class BigEndRodBlock extends EndRodBlock {
                     BooleanOp.OR
             )
     );
-    public static final Function<Direction.Axis, Iterable<Direction.Axis>> OTHER_AXES = Util.<Direction.Axis, Iterable<Direction.Axis>>memoize(axis -> {
+    public static final Function<Direction.Axis, Iterable<Direction.Axis>> OTHER_AXES = Util.memoize(axis -> {
         Objects.requireNonNull(axis);
         if (axis == Direction.Axis.X) {
             return List.of(Direction.Axis.Y, Direction.Axis.Z);

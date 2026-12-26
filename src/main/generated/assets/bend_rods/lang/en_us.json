@@ -1,3 +1,5 @@
 {
-  "block.bend_rods.big_end_rod": "Big End Rod"
+  "block.bend_rods.big_end_rod": "Big End Rod",
+  "block.bend_rods.untethered_end_rod": "Untethered End Rod",
+  "tag.block.bend_rods.untethered_end_rods": "Untethered End Rods"
 }

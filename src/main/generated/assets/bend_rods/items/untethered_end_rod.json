@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bend_rods:block/untethered_end_rod"
+  }
+}

@@ -14,6 +14,7 @@ public class BendRodsModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
         blockModelGenerators.createRotatableColumn(BendRodsBlocks.BIG_END_ROD.getBlock());
+        blockModelGenerators.createRotatableColumn(BendRodsBlocks.UNTETHERED_END_ROD.getBlock());
     }
 
     @Override
