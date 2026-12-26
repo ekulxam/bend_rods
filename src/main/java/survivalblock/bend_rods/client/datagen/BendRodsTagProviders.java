@@ -21,9 +21,12 @@ public class BendRodsTagProviders {
                     .add(BendRodsBlocks.HORIZONTAL_BENT_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.VERTICAL_T_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.HORIZONTAL_T_ROD.getBlockItemIdOrThrow())
+                    .add(BendRodsBlocks.NORMAL_T_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.CORNER_RODS.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.VERTICAL_CROSS_RODS.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.HORIZONTAL_CROSS_RODS.getBlockItemIdOrThrow())
+                    .add(BendRodsBlocks.VERTICAL_GUIDE_RODS.getBlockItemIdOrThrow())
+                    .add(BendRodsBlocks.HORIZONTAL_GUIDE_RODS.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.TETRAPOD_ROD.getBlockItemIdOrThrow())
                     .add(BendRodsBlocks.END_ROD_STAR.getBlockItemIdOrThrow());
         }

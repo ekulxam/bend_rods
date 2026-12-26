@@ -35,9 +35,12 @@ public class BendRodsModelProvider extends FabricModelProvider {
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_T_ROD.getBlock());
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.VERTICAL_CROSS_RODS.getBlock());
         blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.HORIZONTAL_CROSS_RODS.getBlock());
+        blockModelGenerators.createNonTemplateHorizontalBlock(BendRodsBlocks.VERTICAL_GUIDE_RODS.getBlock());
 
         createPseudoStairs(blockModelGenerators, BendRodsBlocks.VERTICAL_BENT_ROD.getBlock());
         createPseudoStairs(blockModelGenerators, BendRodsBlocks.CORNER_RODS.getBlock());
+        createPseudoStairs(blockModelGenerators, BendRodsBlocks.NORMAL_T_ROD.getBlock());
+        createPseudoStairs(blockModelGenerators, BendRodsBlocks.HORIZONTAL_GUIDE_RODS.getBlock());
     }
 
     @Override

@@ -1,0 +1,10 @@
+{
+  "type": "volucraft:amalgamation_shapeless",
+  "ingredients": [
+    "minecraft:end_rod",
+    "minecraft:end_rod"
+  ],
+  "result": {
+    "id": "bend_rods:untethered_end_rod"
+  }
+}

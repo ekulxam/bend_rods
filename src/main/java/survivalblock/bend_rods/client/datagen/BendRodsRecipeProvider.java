@@ -13,6 +13,7 @@ import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.block.Blocks;
 import survivalblock.bend_rods.common.init.BendRodsBlocks;
 import survivalblock.volucraft.common.recipe.datagen.ShapedAmalgamationRecipeBuilder;
+import survivalblock.volucraft.common.recipe.datagen.ShapelessAmalgamationRecipeBuilder;
 import survivalblock.volucraft.mixin.RecipeProviderAccessor;
 
 import java.util.List;
@@ -39,6 +40,29 @@ public class BendRodsRecipeProvider extends FabricRecipeProvider {
                         ))
                         .define('|', END_ROD)
                         .unlockedBy(getHasName(END_ROD), has(END_ROD))
+                        .save(this.output);
+                ShapelessAmalgamationRecipeBuilder.shapeless(items, RecipeCategory.DECORATIONS, BendRodsBlocks.UNTETHERED_END_ROD)
+                        .requires(END_ROD, 2)
+                        .unlockedBy(getHasName(END_ROD), has(END_ROD))
+                        .save(this.output);
+                ShapedAmalgamationRecipeBuilder.shaped(items, RecipeCategory.DECORATIONS, BendRodsBlocks.END_ROD_STAR, 2)
+                        .pattern(List.of(
+                                "   ",
+                                " | ",
+                                "   "
+                        ))
+                        .pattern(List.of(
+                                " | ",
+                                "| |",
+                                " | "
+                        ))
+                        .pattern(List.of(
+                                "   ",
+                                " | ",
+                                "   "
+                        ))
+                        .define('|', BendRodsBlocks.UNTETHERED_END_ROD)
+                        .unlockedBy(getHasName(BendRodsBlocks.UNTETHERED_END_ROD), has(BendRodsBlocks.UNTETHERED_END_ROD))
                         .save(this.output);
             }
         };

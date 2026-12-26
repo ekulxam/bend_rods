@@ -4,11 +4,14 @@
   "block.bend_rods.end_rod_star": "End Rod Star",
   "block.bend_rods.horizontal_bent_rod": "Horizontal Bent Rod",
   "block.bend_rods.horizontal_cross_rods": "Horizontal Cross Rods",
+  "block.bend_rods.horizontal_guide_rods": "Horizontal Guide Rods",
   "block.bend_rods.horizontal_t_rod": "Horizontal T Rod",
+  "block.bend_rods.normal_t_rod": "Normal T Rod",
   "block.bend_rods.tetrapod_rod": "Tetrapod Rod",
   "block.bend_rods.untethered_end_rod": "Untethered End Rod",
   "block.bend_rods.vertical_bent_rod": "Vertical Bent Rod",
   "block.bend_rods.vertical_cross_rods": "Vertical Cross Rods",
+  "block.bend_rods.vertical_guide_rods": "Vertical Guide Rods",
   "block.bend_rods.vertical_t_rod": "Vertical T Rod",
   "tag.block.bend_rods.untethered_end_rods": "Untethered End Rods"
 }
